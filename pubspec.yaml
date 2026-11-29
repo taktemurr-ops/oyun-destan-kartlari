@@ -1,0 +1,24 @@
+name: oyun_destan_kartlari
+description: "Destan Kartları – Strateji ve Roguelike merkez uygulamasının oyunu."
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  studio_core:
+    git:
+      url: https://github.com/taktemurr-ops/studio-core
+      ref: e4fe0a4debf3ee25cc20d27bf518846457e58da4
+  strateji_motoru:
+    git:
+      url: https://github.com/taktemurr-ops/strateji-motoru
+      ref: a3585a80dd4584b646b45bc6b42d04bb5d890c92
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
